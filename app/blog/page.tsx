@@ -33,9 +33,18 @@ export default async function BlogIndexPage({
 
   return (
     <>
-      <div className="blogHeader">
-        <h1>Notes from the lab & the codebase.</h1>
-        <p>Writing on computational genomics, bioinformatics tooling, and building clinical software that ships.</p>
+      <div className="blogHeader profileHeader">
+        <img
+          src="https://avatars.githubusercontent.com/u/200632102?v=4"
+          alt="Dr. Jyotsna Priyam"
+          className="profilePhoto"
+        />
+        <div>
+          <h1>Dr. Jyotsna Priyam</h1>
+          <p className="profileTitle">
+            IIT Mandi · ICGEB · AI-Driven Digital Health · Founder, Biomedical AI Platforms
+          </p>
+        </div>
       </div>
 
       {categories.length > 0 && (

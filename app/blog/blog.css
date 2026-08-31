@@ -38,6 +38,37 @@
   margin-bottom: 50px;
 }
 
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.profilePhoto {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--white);
+  box-shadow: 0 8px 24px -10px rgba(12, 42, 46, 0.4);
+  flex-shrink: 0;
+}
+
+.profileHeader h1 {
+  font-weight: 600;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 0 0 6px;
+}
+
+.profileTitle {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--teal-deep);
+  margin: 0;
+}
+
 .blogHeader h1 {
   font-family: var(--display);
   font-weight: 300;
