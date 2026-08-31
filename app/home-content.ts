@@ -1,10 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Jyotsna Priyam — Computational Genomics & Bio-Software</title>
-<style>
+// Auto-extracted from the original static index.html to preserve the exact design.
+export const HOME_STYLE = `
+
   @import url('https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
   :root{
@@ -295,10 +291,10 @@
   .trow .tdesc{font-family:var(--display);font-weight:300;font-size:15.5px;color:var(--ink-soft);line-height:1.72;}
 
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
-</style>
-</head>
-<body>
 
+`;
+
+export const HOME_BODY = `
 <div id="cursor"></div>
 <canvas id="scene"></canvas>
 <div id="scene-mask"></div>
@@ -310,6 +306,7 @@
     <a href="#products" data-cursor>Products</a>
     <a href="#research" data-cursor>Research</a>
     <a href="#experience" data-cursor>Experience</a>
+    <a href="/blog" data-cursor>Blog</a>
     <a href="#contact" data-cursor>Contact</a>
   </div>
 </div>
@@ -834,9 +831,10 @@
 
   </div>
 </div>
+`;
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script>
+export const HOME_SCRIPT = `
+
 /* =========================================================
    3D SCENE: rotating DNA double helix + particle field
    reacts to scroll (helix rises/spins) and cursor (parallax)
@@ -1074,6 +1072,5 @@ function closeProducts(){
 document.addEventListener('keydown', e=>{
   if(e.key === 'Escape'){ closeResearch(); closeTools(); closeProducts(); }
 });
-</script>
-</body>
-</html>
+
+`;

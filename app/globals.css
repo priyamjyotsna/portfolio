@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #f6f8f9;
+  --bg-soft: #eef3f4;
+  --ink: #0c2a2e;
+  --ink-soft: #3c5d61;
+  --ink-faint: #7c989c;
+  --teal: #0bb8a6;
+  --teal-deep: #067a73;
+  --coral: #ff6a5a;
+  --coral-soft: #ff8c7e;
+  --line: rgba(12, 42, 46, 0.1);
+  --white: #ffffff;
+  --display: 'Sora', sans-serif;
+  --alt: 'Space Grotesk', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--display);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
