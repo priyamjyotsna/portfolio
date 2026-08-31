@@ -840,6 +840,7 @@ export const HOME_SCRIPT = `
    reacts to scroll (helix rises/spins) and cursor (parallax)
    ========================================================= */
 (function(){
+  try {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const canvas = document.getElementById('scene');
   const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
@@ -974,6 +975,7 @@ export const HOME_SCRIPT = `
   }
   if(!reduce){ animate(); }
   else { renderer.render(scene,camera); }
+  } catch(e) { console.warn("3D scene failed to init:", e); }
 })();
 
 /* =========================================================
