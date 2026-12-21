@@ -498,7 +498,7 @@ export const HOME_BODY = `
         </div>
         <div class="bo-stats">
           <div class="bo-stat"><b>8</b><small>biology domains</small></div>
-          <div class="bo-stat"><b>MSc→PhD→PostDoc</b><small>expert authors</small></div>
+          <div class="bo-stat"><b>M.Tech→PhD→PostDoc</b><small>expert authors</small></div>
           <div class="bo-stat"><b>2×</b><small>eyes on every task</small></div>
         </div>
       </div>
