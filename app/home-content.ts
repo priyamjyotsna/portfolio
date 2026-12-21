@@ -292,6 +292,106 @@ export const HOME_STYLE = `
 
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
 
+
+  /* ===== BioOrbis highlight ===== */
+  .nav .navlinks a.nav-new{position:relative;color:var(--teal-deep);font-weight:600;}
+  .nav .navlinks a.nav-new::before{content:"";position:absolute;top:-3px;right:-10px;left:auto;width:6px;height:6px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(255,106,90,.6);animation:boPing 2s infinite;}
+  @keyframes boPing{0%{box-shadow:0 0 0 0 rgba(255,106,90,.55);}70%{box-shadow:0 0 0 9px rgba(255,106,90,0);}100%{box-shadow:0 0 0 0 rgba(255,106,90,0);}}
+
+  .hero{padding-bottom:110px;}
+  .bo-pill{align-self:flex-start;width:fit-content;max-width:100%;display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;padding:8px 18px 8px 8px;border-radius:100px;
+    background:#06262a;color:#dff7f3;text-decoration:none;font-family:var(--alt);font-size:14px;font-weight:500;
+    box-shadow:0 12px 34px -14px rgba(6,38,42,.7);border:1px solid rgba(11,184,166,.35);transition:transform .3s, box-shadow .3s;cursor:none;}
+  .bo-pill:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(6,122,115,.8);}
+  .bo-pill .bo-new{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--coral);color:#fff;padding:5px 10px;border-radius:100px;}
+  .bo-pill b{color:#5ff0dc;font-weight:600;}
+  .bo-pill .arr{transition:transform .3s;}
+  .bo-pill:hover .arr{transform:translateX(4px);}
+
+  #bioorbis{padding-top:40px;}
+  .bo-card{position:relative;overflow:hidden;border-radius:32px;display:grid;grid-template-columns:1.05fr .95fr;
+    background:radial-gradient(120% 90% at 0% 0%,#0b3a3d 0%,#05191c 55%,#030f11 100%);color:#e6f6f4;
+    box-shadow:0 40px 90px -40px rgba(3,15,17,.75);border:1px solid rgba(95,240,220,.12);}
+  .bo-card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(95,240,220,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,240,220,.05) 1px,transparent 1px);
+    background-size:44px 44px;mask-image:radial-gradient(80% 80% at 30% 40%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(80% 80% at 30% 40%,#000 30%,transparent 80%);}
+  .bo-laser{position:absolute;width:420px;height:420px;border-radius:50%;pointer-events:none;left:var(--lx,70%);top:var(--ly,45%);transform:translate(-50%,-50%);
+    background:radial-gradient(circle,rgba(95,240,220,.18) 0%,rgba(95,240,220,.06) 35%,transparent 65%);transition:left .25s ease-out, top .25s ease-out;}
+  @media(max-width:900px){.bo-card{grid-template-columns:1fr;}}
+  .bo-body{position:relative;z-index:2;padding:56px 52px;}
+  @media(max-width:600px){.bo-body{padding:40px 26px;}}
+  .bo-badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+  .bo-badge{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:7px 13px;border-radius:100px;
+    border:1px solid rgba(95,240,220,.3);color:#8ff3e5;background:rgba(95,240,220,.06);}
+  .bo-badge.hot{background:var(--coral);border-color:var(--coral);color:#fff;}
+  .bo-name{font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,76px);letter-spacing:-.035em;line-height:.95;margin-bottom:14px;}
+  .bo-name span{background:linear-gradient(100deg,#5ff0dc 0%,#0bb8a6 45%,#ff8c7e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .bo-tag{font-family:var(--display);font-weight:300;font-size:clamp(20px,2.4vw,28px);color:#cfeeea;margin-bottom:22px;letter-spacing:-.01em;}
+  .bo-tag b{font-weight:600;color:#fff;}
+  .bo-desc{font-weight:300;font-size:16px;line-height:1.75;color:#a9cbc7;max-width:52ch;margin-bottom:30px;}
+  .bo-services{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:34px;}
+  @media(max-width:600px){.bo-services{grid-template-columns:1fr;}}
+  .bo-svc{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;border-radius:14px;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);font-family:var(--alt);font-size:14px;color:#e6f6f4;transition:border-color .3s, background .3s, transform .3s;}
+  .bo-svc:hover{border-color:rgba(95,240,220,.45);background:rgba(95,240,220,.07);transform:translateY(-2px);}
+  .bo-svc i{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7aa9a4;white-space:nowrap;}
+  .bo-svc i.now{color:#5ff0dc;}
+  .bo-svc i.now::before{content:"● ";}
+  .bo-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
+  .bo-btn{font-family:var(--alt);font-weight:600;font-size:15px;padding:15px 28px;border-radius:100px;text-decoration:none;display:inline-flex;gap:10px;align-items:center;transition:transform .3s, box-shadow .3s, gap .3s;cursor:none;}
+  .bo-btn.main{background:linear-gradient(100deg,#5ff0dc,#0bb8a6);color:#04181b;box-shadow:0 14px 36px -12px rgba(95,240,220,.55);}
+  .bo-btn.main:hover{transform:translateY(-3px);gap:14px;}
+  .bo-btn.ghost{color:#e6f6f4;border:1.5px solid rgba(255,255,255,.18);}
+  .bo-btn.ghost:hover{border-color:#5ff0dc;color:#5ff0dc;transform:translateY(-3px);}
+  .bo-note{margin-top:26px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:#5d817d;}
+
+  .bo-visual{position:relative;z-index:1;min-height:520px;display:flex;align-items:center;justify-content:center;}
+  @media(max-width:900px){.bo-visual{min-height:440px;}}
+  .bo-scope{position:relative;width:min(440px,86vw);aspect-ratio:1;border-radius:50%;
+    background:radial-gradient(circle at 50% 50%,rgba(11,184,166,.18) 0%,rgba(6,38,42,.6) 55%,rgba(3,15,17,.95) 72%);
+    box-shadow:inset 0 0 60px rgba(95,240,220,.15),0 0 0 1px rgba(95,240,220,.18),0 0 80px -10px rgba(11,184,166,.35);}
+  .bo-scope-label{position:absolute;top:-34px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#6fa39d;white-space:nowrap;}
+  .bo-scope-label b{color:var(--coral-soft);font-weight:500;}
+  .bo-scope-label b::before{content:"● ";animation:boBlink 1.4s infinite;}
+  @keyframes boBlink{50%{opacity:.25;}}
+  .bo-ring{position:absolute;border-radius:50%;border:1px dashed rgba(95,240,220,.22);top:50%;left:50%;transform:translate(-50%,-50%);}
+  .bo-ring.r1{width:46%;height:46%;}
+  .bo-ring.r2{width:72%;height:72%;border-style:solid;border-color:rgba(95,240,220,.12);}
+  .bo-ring.r3{width:96%;height:96%;}
+  .bo-core{position:absolute;top:50%;left:50%;width:30%;height:30%;transform:translate(-50%,-50%);}
+  .bo-core svg{width:100%;height:100%;animation:boSpin 26s linear infinite;}
+  .bo-core-glow{position:absolute;top:50%;left:50%;width:34%;height:34%;transform:translate(-50%,-50%);border-radius:50%;
+    background:radial-gradient(circle,rgba(95,240,220,.35),transparent 70%);animation:boBreath 4s ease-in-out infinite;}
+  @keyframes boBreath{50%{transform:translate(-50%,-50%) scale(1.18);opacity:.6;}}
+  @property --boRot{syntax:'<angle>';inherits:true;initial-value:0deg;}
+  @keyframes boOrbit{to{--boRot:360deg;}}
+  .bo-orbit{position:absolute;inset:0;--boRot:0deg;animation:boOrbit var(--t,40s) linear infinite;}
+  .bo-orbit.rev{animation-direction:reverse;}
+  .bo-sat{position:absolute;top:50%;left:50%;width:0;height:0;transform:rotate(calc(var(--a) + var(--boRot))) translateX(calc(var(--r) * var(--k,1))) rotate(calc(-1 * (var(--a) + var(--boRot))));}
+  .bo-sat span{position:absolute;left:0;top:0;transform:translate(-50%,-50%);}
+  .bo-orbit.dots{animation:boSpin var(--t,40s) linear infinite;}
+  .bo-sat em{display:inline-block;font-style:normal;font-family:var(--alt);font-weight:600;font-size:12.5px;white-space:nowrap;padding:7px 12px;border-radius:100px;
+    background:rgba(4,24,27,.85);border:1px solid rgba(95,240,220,.35);color:#dff7f3;box-shadow:0 6px 20px -8px rgba(0,0,0,.6);backdrop-filter:blur(4px);}
+  .bo-sat em.c{border-color:rgba(255,140,126,.55);color:#ffd6d0;}
+  .bo-dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#5ff0dc;box-shadow:0 0 10px #5ff0dc;}
+  @keyframes boSpin{to{transform:rotate(360deg);}}
+  .bo-scope:hover .bo-orbit, .bo-scope:hover .bo-core svg{animation-play-state:paused;}
+  .bo-stats{position:absolute;bottom:34px;left:0;right:0;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;padding:0 20px;}
+  .bo-stat{text-align:center;}
+  @media(max-width:600px){
+    .bo-visual{flex-direction:column;gap:26px;min-height:0;padding:56px 0 40px;}
+    .bo-scope{width:300px;--k:.66;}
+    .bo-sat em{font-size:11px;padding:6px 10px;}
+    .bo-stats{position:static;gap:20px;}
+  }
+  .bo-stat b{display:block;font-family:var(--display);font-weight:700;font-size:24px;color:#fff;letter-spacing:-.02em;}
+  .bo-stat small{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#6fa39d;}
+  .trow.bo-row{position:relative;}
+  .trow.bo-row::before{content:"";position:absolute;left:-22px;top:0;bottom:0;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--coral),var(--teal));}
+  @media(max-width:720px){.trow.bo-row::before{left:-14px;}}
+  @media(max-width:520px){.bo-pill .bo-more{display:none;}}
+  .trow.bo-row .torg a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--coral);}
+  @media(prefers-reduced-motion:reduce){.bo-orbit,.bo-core svg,.bo-core-glow{animation:none;}}
 `;
 
 export const HOME_BODY = `
@@ -302,6 +402,7 @@ export const HOME_BODY = `
 <div class="nav" id="nav">
   <div class="logo"><span class="pulse"></span>Dr.&nbsp;Jyotsna&nbsp;Priyam</div>
   <div class="navlinks">
+    <a href="#bioorbis" class="nav-new" data-cursor>BioOrbis</a>
     <a href="#pipeline" data-cursor>Pipeline</a>
     <a href="#products" data-cursor>Products</a>
     <a href="#research" data-cursor>Research</a>
@@ -315,6 +416,7 @@ export const HOME_BODY = `
 
   <!-- ===== HERO ===== -->
   <header class="hero wrap">
+    <a class="bo-pill reveal in" href="#bioorbis" data-cursor><span class="bo-new">New</span><span>Co-founder, <b>BioOrbis</b><span class="bo-more"> — biology for frontier AI</span></span><span class="arr">→</span></a>
     <div class="hero-eyebrow reveal in"><span>IIT Mandi · ICGEB · AI-Driven Digital Health · Founder, Biomedical AI Platforms</span></div>
     <h1 class="mega">
       <span class="row"><span>I take ideas from</span></span>
@@ -328,6 +430,80 @@ export const HOME_BODY = `
     </div>
     <div class="hero-scrollhint"><span class="ln"></span>scroll to explore</div>
   </header>
+
+  <!-- ===== BIOORBIS (highlight) ===== -->
+  <section id="bioorbis" class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag reveal">Now building</div>
+        <h2 class="title reveal">Where biology meets<br><b class="tl">frontier AI.</b></h2>
+      </div>
+      <p class="sec-lead reveal d1">My newest venture — a biology-only data and evaluation partner for AI labs, built and reviewed by working biologists.</p>
+    </div>
+
+    <div class="bo-card reveal" id="boCard">
+      <div class="bo-laser"></div>
+      <div class="bo-body">
+        <div class="bo-badges">
+          <span class="bo-badge hot">Co-founder</span>
+          <span class="bo-badge">2026 — Present</span>
+          <span class="bo-badge">bioorbis.bio</span>
+        </div>
+        <div class="bo-name"><span>BioOrbis</span></div>
+        <div class="bo-tag">Biology tasks that <b>frontier models still fail.</b></div>
+        <p class="bo-desc">BioOrbis builds expert biology tasks, benchmarks and review for AI labs. Evaluation is the core. Training data, RL environments and expert review are built around it. Every deliverable is checked by a reviewer who did not make it.</p>
+        <div class="bo-services">
+          <div class="bo-svc" data-cursor>Evaluation tasks &amp; custom benchmarks <i class="now">Live</i></div>
+          <div class="bo-svc" data-cursor>Expert review &amp; QA <i class="now">Live</i></div>
+          <div class="bo-svc" data-cursor>Training data for fine-tuning &amp; RL <i>On request</i></div>
+          <div class="bo-svc" data-cursor>Sandboxed RL environments <i>On request</i></div>
+          <div class="bo-svc" data-cursor>Expert agent trajectories <i>On request</i></div>
+          <div class="bo-svc" data-cursor>Biosafety evaluation <i>Pilot</i></div>
+        </div>
+        <div class="bo-cta">
+          <a class="bo-btn main" href="https://bioorbis.bio" target="_blank" rel="noopener" data-cursor>Visit bioorbis.bio <span>↗</span></a>
+          <a class="bo-btn ghost" href="mailto:hi@bioorbis.bio" data-cursor>hi@bioorbis.bio</a>
+        </div>
+        <div class="bo-note">Benchmark names belong to their authors. BioOrbis is not affiliated with them.</div>
+      </div>
+
+      <div class="bo-visual">
+        <div class="bo-scope" data-cursor>
+          <div class="bo-scope-label">63× oil · <b>live</b></div>
+          <div class="bo-ring r1"></div><div class="bo-ring r2"></div><div class="bo-ring r3"></div>
+          <div class="bo-core-glow"></div>
+          <div class="bo-core">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <defs><linearGradient id="boG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ff0dc"/><stop offset="1" stop-color="#ff8c7e"/></linearGradient></defs>
+              <circle cx="50" cy="50" r="44" fill="none" stroke="url(#boG)" stroke-width="1.2" opacity=".55"/>
+              <path d="M30 18 C70 34, 30 66, 70 82" fill="none" stroke="#5ff0dc" stroke-width="3" stroke-linecap="round"/>
+              <path d="M70 18 C30 34, 70 66, 30 82" fill="none" stroke="#ff8c7e" stroke-width="3" stroke-linecap="round"/>
+              <g stroke="#cfeeea" stroke-width="1.6" opacity=".7" stroke-linecap="round">
+                <line x1="38" y1="24" x2="62" y2="24"/><line x1="44" y1="36" x2="56" y2="36"/><line x1="42" y1="50" x2="58" y2="50"/>
+                <line x1="44" y1="64" x2="56" y2="64"/><line x1="38" y1="76" x2="62" y2="76"/>
+              </g>
+            </svg>
+          </div>
+          <div class="bo-orbit" style="--t:38s">
+            <div class="bo-sat" style="--a:-90deg;--r:118px"><span><em>SciCode</em></span></div>
+            <div class="bo-sat" style="--a:30deg;--r:118px"><span><em class="c">LifeSciBench</em></span></div>
+            <div class="bo-sat" style="--a:150deg;--r:118px"><span><em>LAB-Bench</em></span></div>
+          </div>
+          <div class="bo-orbit rev" style="--t:52s">
+            <div class="bo-sat" style="--a:0deg;--r:196px"><span><em>Terminal-Bench</em></span></div>
+            <div class="bo-sat" style="--a:120deg;--r:196px"><span><em class="c">BioMysteryBench</em></span></div>
+            <div class="bo-sat" style="--a:240deg;--r:196px"><span><em>Genomics</em></span></div>
+          </div>
+          <div class="bo-orbit dots" style="--t:24s"><div class="bo-dot" style="top:14%;left:30%"></div><div class="bo-dot" style="top:80%;left:72%"></div></div>
+        </div>
+        <div class="bo-stats">
+          <div class="bo-stat"><b>8</b><small>biology domains</small></div>
+          <div class="bo-stat"><b>MSc→PhD</b><small>expert authors</small></div>
+          <div class="bo-stat"><b>2×</b><small>eyes on every task</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== PIPELINE ===== -->
   <section id="pipeline" class="wrap">
@@ -475,6 +651,19 @@ export const HOME_BODY = `
     </div>
 
     <div class="timeline">
+      <div class="trow bo-row reveal" data-cursor>
+        <div>
+          <div class="tperiod">2026 — Present</div>
+          <div class="torg"><a href="https://bioorbis.bio" target="_blank" rel="noopener">BioOrbis</a></div>
+          <div class="tplace">New Delhi · Co-founder</div>
+        </div>
+        <div>
+          <div class="tbadge2">Co-founder</div>
+          <div class="trole">Biology data and evaluation for frontier AI.</div>
+          <div class="tdesc">Co-founded a biology-only partner for AI labs. We build expert evaluation tasks and custom benchmarks, run independent review of existing benchmarks, and offer training data and RL environments on request. All work is made and checked by working biologists.</div>
+        </div>
+      </div>
+
       <div class="trow reveal" data-cursor>
         <div>
           <div class="tperiod">Mar 2025 — Present</div>
@@ -1075,4 +1264,12 @@ document.addEventListener('keydown', e=>{
   if(e.key === 'Escape'){ closeResearch(); closeTools(); closeProducts(); }
 });
 
+
+/* BioOrbis card: glow follows cursor */
+(function(){
+  const c=document.getElementById('boCard'); if(!c) return;
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();
+    c.style.setProperty('--lx',((e.clientX-r.left)/r.width*100)+'%');
+    c.style.setProperty('--ly',((e.clientY-r.top)/r.height*100)+'%');});
+})();
 `;
