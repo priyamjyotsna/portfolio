@@ -376,7 +376,7 @@ export const HOME_STYLE = `
   .bo-dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#5ff0dc;box-shadow:0 0 10px #5ff0dc;}
   @keyframes boSpin{to{transform:rotate(360deg);}}
   .bo-scope:hover .bo-orbit, .bo-scope:hover .bo-core svg{animation-play-state:paused;}
-  .bo-stats{position:absolute;bottom:34px;left:0;right:0;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;padding:0 20px;}
+  .bo-stats{position:absolute;bottom:34px;left:0;right:0;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:0 16px;}
   .bo-stat{text-align:center;}
   @media(max-width:600px){
     .bo-visual{flex-direction:column;gap:26px;min-height:0;padding:56px 0 40px;}
@@ -384,7 +384,7 @@ export const HOME_STYLE = `
     .bo-sat em{font-size:11px;padding:6px 10px;}
     .bo-stats{position:static;gap:20px;}
   }
-  .bo-stat b{display:block;font-family:var(--display);font-weight:700;font-size:24px;color:#fff;letter-spacing:-.02em;}
+  .bo-stat b{display:block;font-family:var(--display);font-weight:700;font-size:20px;white-space:nowrap;color:#fff;letter-spacing:-.02em;}
   .bo-stat small{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#6fa39d;}
   .trow.bo-row{position:relative;}
   .trow.bo-row::before{content:"";position:absolute;left:-22px;top:0;bottom:0;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--coral),var(--teal));}
@@ -416,7 +416,7 @@ export const HOME_BODY = `
 
   <!-- ===== HERO ===== -->
   <header class="hero wrap">
-    <a class="bo-pill reveal in" href="#bioorbis" data-cursor><span class="bo-new">New</span><span>Co-founder, <b>BioOrbis</b><span class="bo-more"> — biology for frontier AI</span></span><span class="arr">→</span></a>
+    <a class="bo-pill reveal in" href="#bioorbis" data-cursor><span class="bo-new">New</span><span>Founder, <b>BioOrbis</b><span class="bo-more"> — biology for frontier AI</span></span><span class="arr">→</span></a>
     <div class="hero-eyebrow reveal in"><span>IIT Mandi · ICGEB · AI-Driven Digital Health · Founder, Biomedical AI Platforms</span></div>
     <h1 class="mega">
       <span class="row"><span>I take ideas from</span></span>
@@ -445,7 +445,7 @@ export const HOME_BODY = `
       <div class="bo-laser"></div>
       <div class="bo-body">
         <div class="bo-badges">
-          <span class="bo-badge hot">Co-founder</span>
+          <span class="bo-badge hot">Founder</span>
           <span class="bo-badge">2026 — Present</span>
           <span class="bo-badge">bioorbis.bio</span>
         </div>
@@ -498,7 +498,7 @@ export const HOME_BODY = `
         </div>
         <div class="bo-stats">
           <div class="bo-stat"><b>8</b><small>biology domains</small></div>
-          <div class="bo-stat"><b>MSc→PhD</b><small>expert authors</small></div>
+          <div class="bo-stat"><b>MSc→PhD→PostDoc</b><small>expert authors</small></div>
           <div class="bo-stat"><b>2×</b><small>eyes on every task</small></div>
         </div>
       </div>
@@ -655,12 +655,12 @@ export const HOME_BODY = `
         <div>
           <div class="tperiod">2026 — Present</div>
           <div class="torg"><a href="https://bioorbis.bio" target="_blank" rel="noopener">BioOrbis</a></div>
-          <div class="tplace">New Delhi · Co-founder</div>
+          <div class="tplace">New Delhi · Founder</div>
         </div>
         <div>
-          <div class="tbadge2">Co-founder</div>
+          <div class="tbadge2">Founder</div>
           <div class="trole">Biology data and evaluation for frontier AI.</div>
-          <div class="tdesc">Co-founded a biology-only partner for AI labs. We build expert evaluation tasks and custom benchmarks, run independent review of existing benchmarks, and offer training data and RL environments on request. All work is made and checked by working biologists.</div>
+          <div class="tdesc">Founded a biology-only partner for AI labs. We build expert evaluation tasks and custom benchmarks, run independent review of existing benchmarks, and offer training data and RL environments on request. All work is made and checked by working biologists.</div>
         </div>
       </div>
 
