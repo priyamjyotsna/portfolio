@@ -469,7 +469,7 @@ export const HOME_BODY = `
 
       <div class="bo-visual">
         <div class="bo-scope" data-cursor>
-          <div class="bo-scope-label">63× oil · <b>live</b></div>
+          <div class="bo-scope-label"><b>live</b></div>
           <div class="bo-ring r1"></div><div class="bo-ring r2"></div><div class="bo-ring r3"></div>
           <div class="bo-core-glow"></div>
           <div class="bo-core">
